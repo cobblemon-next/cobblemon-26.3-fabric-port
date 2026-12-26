@@ -28,6 +28,8 @@ Cobblemon brings Pokémon into Minecraft's world: discover them in the wild, bui
 
 This repository contains the **Cobblemon port**. Addons and the Aventura modpack are developed separately and are not bundled here.
 
+For the separately maintained Asymmetric Battles and Raid Dens ports, see the [addon installation guide (Português)](docs/GUIA-INSTALACAO-ADDONS.md).
+
 ## Getting started
 
 Use an installation dedicated to this port. For multiplayer, every player and the server should use the same port build.
